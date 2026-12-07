@@ -53,6 +53,10 @@ I am happy to discuss the architecture and design decisions in detail.
 ## Education
 
 Undergraduate degree in Systems Analysis and Development (Tecnólogo)<br>
-Unipê, João Pessoa, Brazil · in progress
+Unipê, João Pessoa, Brazil · expected December 2026
+
+## Languages
+
+Portuguese (native) · English (B2, CEFR)
 
 </div>
