@@ -1,58 +1,50 @@
 <div align="center">
 
-# Olá, eu sou o Lúcio Lima
+# Lúcio Lima
 
-**AI Fullstack Engineer**
+**Full-Stack Software Engineer · AI & Integrations**
 
-Automação de processos · Integrações · Agentes de IA
+TypeScript · Node.js · C# / .NET · PostgreSQL · Docker
 
-Construo sistemas que unem IA, automação e integrações para conectar ferramentas, organizar o atendimento e tirar trabalho repetitivo do caminho das pessoas.
-
-<a href="https://www.linkedin.com/in/luciolimap/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:luciolimap.contato@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-
----
-
-### O que estou fazendo agora
-
-Desenvolvendo **fluxos de automação no n8n** para captação e qualificação de leads<br>
-Integrando **WhatsApp e Chatwoot** para centralizar o atendimento entre setores<br>
-Construindo **agentes de IA** que respondem, triam e encaminham conversas<br>
-Estudando **APIs, webhooks** e boas práticas para manter automações seguras e fáceis de manter
-
-### Ferramentas e tecnologias
-
-| Área | Tecnologias |
-| --- | --- |
-| Linguagens | Python, TypeScript |
-| Automação e integrações | n8n, webhooks, APIs REST |
-| IA | OpenAI, LangChain |
-| Banco de dados | PostgreSQL |
-| Web | HTML5, CSS3 |
-| Cloud e infraestrutura | AWS, Docker |
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
-### Atividade
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=luciolimap&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub de Lúcio Lima" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luciolimap&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas por Lúcio Lima" />
-</p>
-
----
-
-<sub>Sempre aberto a conversar sobre automação, integrações e IA aplicada ao dia a dia das empresas.</sub>
+<a href="https://www.linkedin.com/in/luciolimap/">LinkedIn</a> · <a href="mailto:luciolimap.contato@gmail.com">luciolimap.contato@gmail.com</a>
 
 </div>
+
+---
+
+I build internal software end to end: web apps and APIs, data syncs with ERP and HR systems, AI agents that handle real conversations, and the servers they run on. I work at ADR Empreendimentos, a real estate developer in João Pessoa, Brazil, where the finance, HR and sales teams use what I build every day.
+
+## Selected work
+
+These are company projects, so the code is private. I am happy to walk through the architecture and the decisions behind them.
+
+- **Accounts payable dashboard for finance and leadership.** Node.js and PostgreSQL service that syncs bills from the company's ERP API on a schedule and serves role-based views, including an installable mobile version (PWA). Made the main view load about 65 times faster.
+- **AI recruiting assistant on WhatsApp.** Evolved an LLM agent built on n8n: moved job openings from the prompt into PostgreSQL, added conversation tagging, and built the web app HR uses to manage openings (Node.js, Express, automated tests).
+- **HR system integration.** Extended an ASP.NET Core HR application with an integration to the company's time and attendance API.
+- **Landing pages and website.** Launch pages with lead forms routed to the sales team, a privacy policy written for LGPD (Brazil's equivalent of GDPR), and website performance work (PageSpeed from 54 to 83).
+- **Platform operations.** Upgraded the self-hosted automation platform in production after a staging run, with a rollback plan; container monitoring on a Linux VPS.
+
+## Public projects
+
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [BankCore](https://github.com/luciolimap/BankCore) | Banking core moving from a monolith to microservices: events, eventual consistency, idempotent message handling | C#, .NET, EF Core, RabbitMQ, SQL Server |
+| [inbox-omnichannel](https://github.com/luciolimap/inbox-omnichannel) | One inbox for Telegram, WhatsApp and email: a fast webhook gateway in front of a transactional core | Java, Node.js, PostgreSQL, WebSocket |
+| [app-mobile-flutter](https://github.com/luciolimap/app-mobile-flutter) | Field inspection app with photos, GPS and an offline sync queue | Flutter, Dart |
+| [CoreDev](https://github.com/luciolimap/CoreDev) | Desktop workspace that puts Claude Code, GitHub and the terminal in one window (in progress) | TypeScript, Electron, React |
+
+## Tech
+
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, C#, Java, Python, Dart, SQL |
+| Backend | Node.js (Express, Fastify), ASP.NET Core, REST APIs, webhooks |
+| Data | PostgreSQL, SQL Server, SQLite |
+| Frontend | React, Vite, HTML, CSS, PWA |
+| AI and automation | LLM agents (OpenAI API), n8n, WhatsApp and Chatwoot integrations |
+| Infrastructure | Docker, Docker Compose, Linux VPS, GitHub Actions |
+| Desktop and mobile | Electron, Flutter |
+
+## Education
+
+Systems Analysis and Development (Tecnólogo, undergraduate degree), Unipê, João Pessoa · in progress
